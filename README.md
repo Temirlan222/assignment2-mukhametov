@@ -85,7 +85,3 @@ The request first passes through request ID and logging middleware, and then `ex
 ## Testing with Postman
 
 Import `postman/assignment2.postman_collection.json` (Collection v2.1), start the server, and run the collection in order. The create request stores the generated ID in a collection variable used by the subsequent get, replace, patch, and delete requests. The collection contains the API endpoints, filtering, and five required error cases, with response checks.
-
-## AI usage statement
-
-OpenAI Codex was used to assist with implementation, MVC restructuring, middleware, API testing, and documentation.
